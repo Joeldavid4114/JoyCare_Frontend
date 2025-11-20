@@ -1,0 +1,125 @@
+/* Hero section */
+.hero-section {
+  /* background: linear-gradient(to right, #007bff, #00c6ff); */
+   background-image: url("../img/frontBg.png");
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-content {
+  max-width: 700px;
+  animation: fadeInUp 1s ease-in-out;
+      position: relative;
+    top: 421px;
+    z-index: 2;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-boxbg{
+  position: relative;
+    top: 197px;
+    background-color: black;
+    opacity: 50%;
+    height: 256px;
+    width: 100%;
+}
+
+/* Service cards */
+.service-card {
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  background-color: #ffffff;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* Stories */
+.stories-section {
+  background: linear-gradient(to bottom right, #f8fbff, #ffffff);
+}
+
+.story-card {
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+.story-card:hover {
+  transform: translateY(-5px);
+}
+
+/* CTA section */
+.cta-section {
+  background: linear-gradient(to right, #00b4db, #0083b0);
+}
+/* SCROLLING BANNER */
+.scroll-banner {
+  /* background: rgba(0, 0, 0, 0.35); */
+  color: white;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 8px 14px;
+  border-radius: 30px;
+  font-weight: 600;
+  display: inline-block;
+  backdrop-filter: blur(3px);
+  position: absolute;
+    top: 700px;
+    width: 100%;
+}
+
+.scroll-text {
+  display: inline-block;
+  padding-left: 100%;
+  animation: scroll 12s linear infinite;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* WHY CHOOSE US */
+.why-choose-us {
+  background: #f8f9fa;
+}
+
+.choose-card {
+  transition: 0.3s ease-in-out;
+  border-radius: 12px;
+}
+
+.choose-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.choose-card i {
+  color: #0d6efd;
+}
+.service-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}

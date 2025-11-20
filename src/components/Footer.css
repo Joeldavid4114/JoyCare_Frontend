@@ -1,0 +1,30 @@
+.joycare-footer {
+  background: linear-gradient(to right, #0083b0, #00b4db);
+  font-family: "Poppins", sans-serif;
+}
+
+.footer-link {
+  color: #eaf6ff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.footer-social {
+  font-size: 1.3rem;
+  color: #fff;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.footer-social:hover {
+  transform: scale(1.1);
+  color: #eaf6ff;
+}
+
+hr {
+  opacity: 0.3;
+}

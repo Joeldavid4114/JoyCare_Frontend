@@ -1,0 +1,92 @@
+.register-page {
+  background: linear-gradient(135deg, #6f42c1, #0d6efd);
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 15px;
+}
+
+.register-container {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  width: 100%;
+  max-width: 600px;/* Wider layout */
+  padding: 40px 60px; /* Horizontal padding for a wide look */
+  border-radius: 1.2rem;
+  transition: all 0.4s ease;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+}
+
+.register-container:hover {
+  transform: translateY(-4px);
+}
+
+.register-header {
+  text-align: center;
+      margin-bottom: 0px;
+    margin-top: -35px;
+}
+
+.register-header i {
+  color: #0d6efd;
+  animation: float 2s ease-in-out infinite;
+}
+
+.register-header h2 {
+  font-weight: 700;
+  font-size: 1.8rem;
+  margin-top: 10px;
+}
+
+.form-label {
+  font-weight: 500;
+}
+
+.input-group-text {
+  background-color: #fff;
+  border-right: none;
+}
+
+input.form-control {
+  border-left: none;
+  padding: 12px;
+  font-size: 1rem;
+}
+
+input:focus {
+  box-shadow: none !important;
+  border-color: #0d6efd !important;
+}
+
+.btn {
+  font-size: 1.1rem;
+  padding: 12px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(13, 110, 253, 0.3);
+}
+
+.pointer {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.pointer:hover {
+  color: #0b5ed7;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
